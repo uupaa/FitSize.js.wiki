@@ -13,3 +13,5 @@ FitSize.calc(screenWidth,
              contentWidth,
              contentHeight) // ->  { r: 1.428, w: 500, h: 571 }
 ```
+
+戻り値は Object です。 r には ratio (拡大/縮小率) が、 w と h には、スクリーンに収まる形に拡大/縮小した幅と高さが格納されています。
